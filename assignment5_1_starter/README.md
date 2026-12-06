@@ -99,7 +99,18 @@ Overall, the bar results support the hypothesis that existing bar-visiting habit
 
 There are **3,996 coffee-coupon observations**, of which **1,995 were accepted (49.92%)**.
 
+### Investigation summary
+
+- **Visit frequency:** Acceptance is highest among those reporting 4–8 monthly coffee-house visits (68.59%), compared with 18.88% among those who never visit.
+- **Time of day:** Acceptance peaks at 10 AM (64.07%), followed by 2 PM (54.79%).
+- **Gender:** Overall rates are similar: 49.24% for women and 50.64% for men.
+- **Gender and time:** Women have higher observed rates at 10 AM and 2 PM; men have higher rates at 7 AM, 6 PM, and 10 PM. Both groups peak at 10 AM.
+
+Visit frequency and time of day show clearer descriptive differences than overall gender. The charts below reproduce the notebook's results; they show acceptance percentages within each group, not counts or confirmed purchase rates.
+
 ### Monthly coffee-house visits
+
+![Coffee coupon acceptance rate by monthly coffee-house visit frequency](images/coffee_acceptance_by_visits.png)
 
 | Visit frequency | Observations | Acceptance rate |
 |---|---:|---:|
@@ -115,6 +126,8 @@ The **72 coffee-coupon observations with missing coffee-house visit frequency** 
 
 ### Time of day
 
+![Coffee coupon acceptance rate by time of day](images/coffee_acceptance_by_time.png)
+
 | Time | Observations | Acceptance rate |
 |---|---:|---:|
 | 7 AM | 913 | 44.58% |
@@ -127,6 +140,8 @@ Mid-morning has the highest acceptance rate, followed by 2 PM. However, 7 AM doe
 
 ### Gender
 
+![Coffee coupon acceptance rate by gender](images/coffee_acceptance_by_gender.png)
+
 | Gender | Observations | Accepted | Acceptance rate |
 |---|---:|---:|---:|
 | Female | 2,051 | 1,010 | 49.24% |
@@ -135,6 +150,8 @@ Mid-morning has the highest acceptance rate, followed by 2 PM. However, 7 AM doe
 The overall difference is **1.40 percentage points**, with men having the higher observed rate. Without an assessment of statistical uncertainty, this small difference alone does not establish a meaningful gender-based preference.
 
 ### Gender and time of day
+
+![Coffee coupon acceptance rate by gender and time of day](images/coffee_acceptance_by_gender_and_time.png)
 
 Each entry below reports the acceptance rate and group size.
 
