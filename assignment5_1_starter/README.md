@@ -85,13 +85,13 @@ The following results reproduce the groups actually implemented in the notebook,
 | Age over 25 and bar frequency `4~8` or `gt8` | 136 | 77.21% |
 | Bar frequency `4~8` or `gt8`, no child passenger, and occupation other than farming, fishing, or forestry | 191 | 77.49% |
 | Bar frequency `4~8` or `gt8`, no child passenger, and not widowed | 191 | 77.49% |
-| Bar frequency `4~8` or `gt8` and age category `below21` or `21` | 63 | 76.19% |
+| Bar frequency `4~8` or `gt8` and age under 30 (`below21`, `21`, `26`) | 136 | 80.88% |
 | Restaurant-under-$20 frequency `gt8` and income below $50,000 | 96 | 59.38% |
-| Meets at least one of the final three conditions | 271 | 70.85% |
+| Meets at least one of the final three conditions | 272 | 70.96% |
 
 For the over-25 comparison, the other classified observations have a **33.42%** acceptance rate (n = 1,577), with 304 observations excluded. For the passenger-and-occupation comparison, the other classified observations have a **29.49%** rate (n = 1,448), with 378 observations excluded.
 
-**Grouping limitations:** The notebook uses only `4~8` and `gt8` for its “more than once” groups, leaving `1~3` unclassified when other conditions do not determine membership. These comparisons therefore describe definite higher-frequency visitors, not everyone who visits more than once. The “under 30” implementation selects only `below21` and `21`, omitting the recorded `26` age category. The restaurant comparison uses only `gt8`, because `4~8` cannot establish strictly more than four visits. Exclusions reflect these grouping choices as well as missing data; the comparison groups are not always all remaining bar observations. The final three subgroups overlap, so their counts should not be added together.
+**Grouping limitations:** For the assignment's “more than once” questions, the notebook conservatively selects only `4~8` and `gt8`, labeling these implemented groups as **more than three visits per month**. The `1~3` category remains unclassified when other conditions do not determine membership. These comparisons therefore do not include everyone who visits more than once. The under-30 selection includes `below21`, `21`, and `26`; 213 observations remain unclassified in that comparison. The restaurant selection uses only `gt8` (**more than eight visits**), because `4~8` cannot establish strictly more than four visits. Exclusions reflect these grouping choices as well as missing data; the comparison groups are not always all remaining bar observations. The final three subgroups overlap, so their counts should not be added together.
 
 Overall, the bar results support the hypothesis that existing bar-visiting habits are associated with willingness to accept a bar coupon.
 
