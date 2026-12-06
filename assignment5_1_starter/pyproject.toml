@@ -1,0 +1,17 @@
+[project]
+name = "assignment5-1"
+version = "0.1.0"
+description = "Coupon acceptance analysis course assignment"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=6.29,<8",
+    "jupyterlab>=4,<5",
+    "matplotlib>=3.8,<4",
+    "numpy>=1.26,<3",
+    "pandas>=2.2,<3",
+    "seaborn>=0.13,<0.14",
+]
+
+[tool.uv]
+# This is a notebook project, not an installable Python package.
+package = false
